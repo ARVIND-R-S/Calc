@@ -1,0 +1,28 @@
+.cont{
+    border:2px solid black;
+    width:205px;
+    padding:10px;
+    margin-left:42%;
+    background: linear-gradient(45deg,red,yellow,red);
+}
+.calci{
+    diaplay:flex;
+    justify-content: space-between;
+}
+.calc{
+    display:flex;
+    justify-content: space-between;
+    padding:10px;
+}
+button{
+    background-color:orange;
+    width:50px;
+    border-radius: 90%;
+}
+#tbox{
+    padding:10px;
+    padding-left: 25px;
+}
+h2{
+    text-align: center;
+}

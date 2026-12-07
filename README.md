@@ -25,7 +25,105 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
+```
+calci.html
+<html>
+    <head>
+        <title>
+            CALCULATOR 
+        </title>
+        <link href="calcs.css" rel="stylesheet">
+        <script src="cal.js"></script>
+    </head>
+    <body class="body">
+            <h2>
+                CALCULATOR
+            </h2>
+            <h2>
+                ARVIND R S - (26017022)
+            </h2>
+        <div class="cont">
+            <input type="text" disabled id="tbox"><br><br>
+            <div class="calci">
+                <div class="calc">
+                    <button onclick="append('9')">9</button>
+                    <button onclick="append('8')">8</button>
+                    <button onclick="append('7')">7</button>
+                    <button onclick="AC()">AC</button><br><br>
+                </div>
+                <div class="calc">
+                    <button onclick="append('6')">6</button>
+                    <button onclick="append('5')">5</button>
+                    <button onclick="append('4')">4</button>
+                    <button onclick="appendop('+')">+</button><br><br>
+                </div>
+                <div class="calc">
+                    <button onclick="append('3')">3</button>
+                    <button onclick="append('2')">2</button>
+                    <button onclick="append('1')">1</button>
+                    <button onclick="appendop('*')">*</button><br><br>
+                </div>
+                <div class="calc">
+                    <button onclick="append('.')">.</button>
+                    <button onclick="append('0')">0</button>
+                    <button onclick="appendop('/')">/</button>
+                    <button onclick="res()">=</button><br><br>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
 
+calcs.css
+.cont{
+    border:2px solid black;
+    width:205px;
+    padding:10px;
+    margin-left:42%;
+    background: linear-gradient(45deg,red,yellow,red);
+}
+.calci{
+    diaplay:flex;
+    justify-content: space-between;
+}
+.calc{
+    display:flex;
+    justify-content: space-between;
+    padding:10px;
+}
+button{
+    background-color:orange;
+    width:50px;
+    border-radius: 90%;
+}
+#tbox{
+    padding:10px;
+    padding-left: 25px;
+}
+h2{
+    text-align: center;
+}
+
+cal.js
+function append(a)
+{
+    document.getElementById('tbox').value += a;
+}
+function appendop(b)
+{
+    document.getElementById('tbox').value += b;
+}
+function res()
+{
+    var c = document.getElementById('tbox').value;
+    document.getElementById('tbox').value = eval(c);
+}
+function AC()
+{
+    document.getElementById('tbox').value = "";
+}
+window.AC = AC;
+```
 ## OUTPUT:
 
 ## RESULT:
